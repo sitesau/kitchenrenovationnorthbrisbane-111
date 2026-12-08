@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1147,
+  "structure": "umbrella",
+  "slug": "kitchenrenovationnorthbrisbane-111",
+  "project": "kitchen-renovations-north-brisbane-quotes-explained-ca3ef58d8d1",
+  "parent_t1_ref": "kitchenrenovationnorthbrisbane-155",
+  "node_role": "feeder",
+  "money_target": "kitchenrenovationnorthbrisbane.com.au",
+  "primary_kw": "kitchen renovations north brisbane quotes explained",
+  "intended_url": "http://kitchen-renovations-north-brisbane-quotes-explained-ca3ef58d8d1.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "0c20d47ab2ed5946",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/kitchenrenovationnorthbrisbane-155/",
+      "anchor": "Kitchen Renovations North Brisbane Before You Start: Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
